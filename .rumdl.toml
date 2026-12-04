@@ -1,0 +1,28 @@
+[global]
+# prose lines are not wrapped; tables and code would break at any limit (MD013)
+# GFM tables use compact |---| separators (MD060)
+# relative links like ../../issues point at GitHub, not at files (MD057)
+disable = ["MD013", "MD057", "MD060"]
+exclude = [
+  ".venv",
+  ".mise",
+  "dist",
+  "release",
+  "runs",
+  "report",
+  "scratch",
+  "samples",
+  "notes",
+  "mutants",
+  "node_modules",
+  "LICENSE",
+  # written by release-please
+  "CHANGELOG.md",
+  # templates are prompts for models, not documents
+  "recording_transcriber/prompts",
+  "examples/*/prompts",
+]
+
+# the support button needs a sized image link
+[MD033]
+allowed-elements = ["a", "img"]

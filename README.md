@@ -163,6 +163,7 @@ Contribution rules and mutation testing (mutmut): `CONTRIBUTING.md`.
 ### Testing
 
 1. Install all dependencies as shown above.
+
 2. Run `pytest` (coverage must stay at or above 95 %):
 
    ```bash
@@ -171,9 +172,10 @@ Contribution rules and mutation testing (mutmut): `CONTRIBUTING.md`.
 
 ### Linting and Code Style
 
-Every file type is linted: [ruff](https://github.com/astral-sh/ruff) (Python), [markdownlint-cli2](https://github.com/DavidAnson/markdownlint-cli2) (Markdown), [shellcheck](https://www.shellcheck.net/) (shell scripts) and [yamllint](https://github.com/adrienverge/yamllint) (YAML), also using [pre-commit](https://pre-commit.com/).
+Every file type is linted: [ruff](https://github.com/astral-sh/ruff) (Python), [rumdl](https://github.com/rvben/rumdl) (Markdown), [shellcheck](https://www.shellcheck.net/) (shell scripts) and [yamllint](https://github.com/adrienverge/yamllint) (YAML), also using [pre-commit](https://pre-commit.com/).
 
 1. Install all dependencies as shown above.
+
 2. (Optional) Install pre-commit hooks:
 
    ```bash
@@ -208,7 +210,7 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/d
 
 <!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
 <!-- prettier-ignore-start -->
-<!-- markdownlint-disable -->
+<!-- rumdl-disable -->
 <table>
   <tbody>
     <tr>
@@ -217,7 +219,7 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/d
   </tbody>
 </table>
 
-<!-- markdownlint-restore -->
+<!-- rumdl-enable -->
 <!-- prettier-ignore-end -->
 
 <!-- ALL-CONTRIBUTORS-LIST:END -->
