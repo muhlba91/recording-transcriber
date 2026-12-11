@@ -10,7 +10,7 @@ python = "3.13.18"
 uv = "0.13.5"
 "pipx:poetry" = { version = "2.4.1", python = "3.13" }
 # linters (mise run lint)
-rumdl = "v0.4.1"
+rumdl = "v0.4.2"
 actionlint = "1.7.12"
 shellcheck = "0.12.0"
 
