@@ -1,5 +1,54 @@
 # Changelog
 
+## [1.1.1](https://github.com/muhlba91/recording-transcriber/compare/v1.1.0...v1.1.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* **ci:** move yamllint to poetry ([f3bd8b6](https://github.com/muhlba91/recording-transcriber/commit/f3bd8b642ccfd777a737e389172c805cb04a15b0))
+* **ci:** stop cancelling main runs ([d8d26b4](https://github.com/muhlba91/recording-transcriber/commit/d8d26b47131b18cee7067878be7bef6c34cd515e))
+
+
+### Miscellaneous Chores
+
+* **ci:** add actionlint job ([0e38582](https://github.com/muhlba91/recording-transcriber/commit/0e3858208e6c164226587413e8265eef7fd573b5))
+* **deps:** update dependency coverage to v7.17.4 ([dce5502](https://github.com/muhlba91/recording-transcriber/commit/dce5502cf6aff8cbd156541ae9b9347c39e1735e))
+* **deps:** update dependency coverage to v7.17.5 ([9d2769c](https://github.com/muhlba91/recording-transcriber/commit/9d2769ca00778a4825976cebce39524d00beaf09))
+* **deps:** update dependency coverage to v7.18.0 ([72943e6](https://github.com/muhlba91/recording-transcriber/commit/72943e6b4af909c5f968b4d02986bcb4fece6c97))
+* **deps:** update dependency google-genai to v3.7.0 ([f6ec9d2](https://github.com/muhlba91/recording-transcriber/commit/f6ec9d2d3e3e73a938f464e2ae55804c5004c0f4))
+* **deps:** update dependency google-genai to v3.8.0 ([99824b1](https://github.com/muhlba91/recording-transcriber/commit/99824b1ee71c2378d63a36642a5f51c7b383567d))
+* **deps:** update dependency google-genai to v3.9.0 ([4698c2f](https://github.com/muhlba91/recording-transcriber/commit/4698c2f53ee8429afb4c280cbfca866764efa31c))
+* **deps:** update dependency httpx to ^0.29.0 ([3e68eaa](https://github.com/muhlba91/recording-transcriber/commit/3e68eaa64645ba26a84f7a5a6fa9537d4a7e52c9))
+* **deps:** update dependency imageio-ffmpeg to v0.8.2 ([a0a010d](https://github.com/muhlba91/recording-transcriber/commit/a0a010dcf70cf7542fbffa1e9efa81b9387ee780))
+* **deps:** update dependency mutmut to v3.10.0 ([33c45e5](https://github.com/muhlba91/recording-transcriber/commit/33c45e576fcf0d1de7638d9c5068b7cbc844357b))
+* **deps:** update dependency mutmut to v3.9.0 ([7747daa](https://github.com/muhlba91/recording-transcriber/commit/7747daac5419a85bd6f9e1f57383dd4d05b21266))
+* **deps:** update dependency npm:markdownlint-cli2 to v0.24.2 ([ac99da1](https://github.com/muhlba91/recording-transcriber/commit/ac99da1507fedf50b96d703ce3aa2bc988c295b8))
+* **deps:** update dependency pyyaml to v6.0.4 ([c9b69a1](https://github.com/muhlba91/recording-transcriber/commit/c9b69a12a2b584d1463c4f879f0bbc234c320c4c))
+* **deps:** update dependency rapidfuzz to v3.14.7 ([ebab750](https://github.com/muhlba91/recording-transcriber/commit/ebab750664c9a96748b0aa09e42c1383684345db))
+* **deps:** update dependency ruff to v0.17.7 ([85e6840](https://github.com/muhlba91/recording-transcriber/commit/85e68405b57e151b709a1ac7ab2d2b68bae010b2))
+* **deps:** update dependency rumdl to v0.3.11 ([d9c5235](https://github.com/muhlba91/recording-transcriber/commit/d9c523556e55a05de616905db128e068b7445db8))
+* **deps:** update dependency rumdl to v0.4.0 ([1f7ab83](https://github.com/muhlba91/recording-transcriber/commit/1f7ab83781e91324b056aef17f01ab750f0f17f1))
+* **deps:** update dependency rumdl to v0.4.1 ([6053fa2](https://github.com/muhlba91/recording-transcriber/commit/6053fa2cc76bb61ab033eb13e8c2c21a41a0f1f1))
+* **deps:** update dependency rumdl to v0.4.2 ([0e7b302](https://github.com/muhlba91/recording-transcriber/commit/0e7b3021e88b600bd05ee6632761b0c6e855b1eb))
+* **deps:** update dependency shellcheck to v0.12.0 ([29d6147](https://github.com/muhlba91/recording-transcriber/commit/29d6147d31682e4411ba30bc22ba9c97538b658b))
+* **deps:** update github/codeql-action action to v4.39.4 ([6112283](https://github.com/muhlba91/recording-transcriber/commit/6112283be60da8cd7d2a8d2fe6412474146ba7cb))
+* **deps:** update github/codeql-action action to v4.39.5 ([891bf02](https://github.com/muhlba91/recording-transcriber/commit/891bf0220d6512c3bfc42f26a0106ed66eb46a75))
+* **deps:** update github/codeql-action action to v4.39.6 ([10e5e8b](https://github.com/muhlba91/recording-transcriber/commit/10e5e8bbd538b14ff11eeaff96d9211c4b368d60))
+* **deps:** update googleapis/release-please-action digest to 21a2b05 ([46af25e](https://github.com/muhlba91/recording-transcriber/commit/46af25e563678dc56a38865ae6f7b6361d2f4cda))
+* **deps:** update googleapis/release-please-action digest to 668c1de ([d3a5ecf](https://github.com/muhlba91/recording-transcriber/commit/d3a5ecf5b1730dbb821151d63c63ce5a30902716))
+* **deps:** update jdx/mise-action action to v5.3.0 ([3e8351c](https://github.com/muhlba91/recording-transcriber/commit/3e8351c760871853520a1eb106930d9ae7483f70))
+* **deps:** update jdx/mise-action action to v5.4.0 ([baf9d8e](https://github.com/muhlba91/recording-transcriber/commit/baf9d8e4ea55a9004a49c56a67f009b0d8dcbb63))
+* **deps:** update jdx/mise-action action to v5.5.0 ([21065a7](https://github.com/muhlba91/recording-transcriber/commit/21065a7e4e548a8b008fae78e04b0e8bd3226427))
+* **deps:** update jdx/mise-action action to v5.6.0 ([7886981](https://github.com/muhlba91/recording-transcriber/commit/788698168066414f8d6b60603cb92cddc7a682f0))
+* **deps:** update node.js to v26.14.0 ([c63fb64](https://github.com/muhlba91/recording-transcriber/commit/c63fb640143b50147f50a4e7990fda4fd1aa2b53))
+* **deps:** update pre-commit hook astral-sh/ruff-pre-commit to v0.17.6 ([374fb75](https://github.com/muhlba91/recording-transcriber/commit/374fb75fbfa3d54dbdff840392293dc7acb1267c))
+* **deps:** update pre-commit hook astral-sh/ruff-pre-commit to v0.17.7 ([d968468](https://github.com/muhlba91/recording-transcriber/commit/d968468e6e0e22617743bddb3b4c07af2a793a91))
+* **deps:** update pre-commit hook gitleaks/gitleaks to v8.30.1 ([3e9110f](https://github.com/muhlba91/recording-transcriber/commit/3e9110fd97116073e695aab36e1df7ff36e7d2df))
+* **deps:** update step-security/harden-runner action to v2.24.0 ([fb9e044](https://github.com/muhlba91/recording-transcriber/commit/fb9e044e3f435da51ac39a9f7aee213720960a7d))
+* remove all-contributors npm setup ([d3fd8c3](https://github.com/muhlba91/recording-transcriber/commit/d3fd8c32c612160fb64ae08d4bf422559c737512))
+* replace markdownlint with rumdl ([27c6847](https://github.com/muhlba91/recording-transcriber/commit/27c6847169405aef28f20607ab0e00d00d1dfb92))
+* update pre-commit config ([68e9258](https://github.com/muhlba91/recording-transcriber/commit/68e92581cd978be831959a2dd2f7e00b63f3932f))
+
 ## [1.1.0](https://github.com/muhlba91/recording-transcriber/compare/v1.0.0...v1.1.0) (2026-11-19)
 
 
