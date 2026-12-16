@@ -647,14 +647,14 @@ urllib3 = ["packaging (>=20.0)", "urllib3 (>=1.26.15,<3.0.0)"]
 
 [[package]]
 name = "google-genai"
-version = "3.9.0"
+version = "3.10.0"
 description = "GenAI Python SDK"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "google_genai-3.9.0-py3-none-any.whl", hash = "sha256:d5366ff26f7849b3c3eaa65b3f2bc9ae8c0c81fee23ed4c1d1dc9e3e5cb9fae9"},
-    {file = "google_genai-3.9.0.tar.gz", hash = "sha256:959cf5e51d1efd1546d689b764a59a01149ce64264bbfc08289de05035e48b44"},
+    {file = "google_genai-3.10.0-py3-none-any.whl", hash = "sha256:f5666bce8ad11c4e0aa55de62a1d5a5f6d0e17d0d6cf6421bf42ee71eea67b31"},
+    {file = "google_genai-3.10.0.tar.gz", hash = "sha256:fc9f1ca10b061012292d29bc94e5f7926c98d335421f0092aa8244702d210ca5"},
 ]
 
 [package.dependencies]
